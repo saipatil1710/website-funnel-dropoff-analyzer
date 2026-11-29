@@ -1,0 +1,12 @@
+{
+  "total_events": 4101646,
+  "unique_sessions": 873960,
+  "min_date": "2019-10-01",
+  "max_date": "2019-10-31",
+  "event_types": [
+    "cart",
+    "purchase",
+    "remove_from_cart",
+    "view"
+  ]
+}
